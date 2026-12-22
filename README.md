@@ -5,7 +5,7 @@
   <img src="./assets/orbit.webp" width="100%" alt="Adisorn Nimprasert, Senior Full-Stack Engineer. A moon orbits a blue ringed planet.">
 </picture>
 
-I write [Windows software for factory floors](https://adisorn.vercel.app/#work). When a connection drops, operators need to know which steps finished and what's safe to retry. I want the same answers when an AI agent works on my code.
+I build [web, mobile, and desktop apps](https://adisorn.vercel.app/) and the systems behind them. I specialize in AI agents and the tools they use to explore codebases, run tests, and pick up where they left off.
 
 <img src="./assets/signal.svg" width="100%" alt="">
 

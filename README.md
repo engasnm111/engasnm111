@@ -19,3 +19,6 @@ Watcher lets me check on agents from my phone. Its [read-only API](https://githu
 
 **[lnwdeck](https://github.com/engasnm111/lnwdeck)** &nbsp; `Rust` `TypeScript` `SQLite`<br>
 This Windows app tracks token usage and costs from [local logs](https://github.com/engasnm111/lnwdeck/blob/main/docs/02_SYSTEM_ARCHITECTURE.md#local-incremental-collection). The dashboard shows remaining quota only when the provider reports it.
+
+**[universal-bypass](https://github.com/engasnm111/universal-bypass)** &nbsp; `JavaScript` `Manifest V3` `Tampermonkey`<br>
+I built a browser extension and a userscript that [skip pre-roll ads](https://github.com/engasnm111/universal-bypass#features) and block pop-ups. Skipping the intro is still your call.
